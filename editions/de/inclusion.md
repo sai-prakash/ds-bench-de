@@ -1,4 +1,4 @@
-# Design system inclusion decisions
+# Germany edition: inclusion decisions
 
 Verification date: **2026-09-01**. Method: `npm view` against the public registry plus a public docs URL check. Vite installability is Phase 2.
 
@@ -16,4 +16,4 @@ Rejected: Bosch, Zalando, N26, Personio, Allianz, Deutsche Bank, Mercedes-Benz (
 
 Noted, not added: @camunda/design-system — method change required.
 
-Pins live in systems/<slug>/manifest.json. Do not bump mid-benchmark.
+Pins live in systems/de/<slug>/manifest.json (baselines in systems/baselines/<slug>/). Do not bump mid-benchmark.

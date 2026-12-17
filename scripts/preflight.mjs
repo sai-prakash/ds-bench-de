@@ -43,7 +43,7 @@ const registryChecks = [];
 if (registry) {
   const slugs = ['sap-ui5', 'siemens-ix', 'telekom-scale', 'porsche-ds', 'db-ux'];
   for (const slug of slugs) {
-    const manifest = JSON.parse(readFileSync(resolve(root, 'systems', slug, 'manifest.json'), 'utf8'));
+    const manifest = JSON.parse(readFileSync(resolve(root, 'systems', 'de', slug, 'manifest.json'), 'utf8'));
     for (const [name, version] of [[manifest.package, manifest.version], ...Object.entries(manifest.peers ?? {})]) {
       if (typeof name !== 'string' || typeof version !== 'string' || !/^\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?(?:\+[0-9A-Za-z.-]+)?$/.test(version)) {
         registryChecks.push({ slug, name, version, status: 'INVALID_PIN' }); continue;

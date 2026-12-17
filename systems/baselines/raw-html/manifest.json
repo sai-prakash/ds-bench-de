@@ -2,6 +2,8 @@
   "slug": "raw-html",
   "displayName": "Raw HTML + CSS",
   "org": "baseline",
+  "country": null,
+  "edition": null,
   "ranked": false,
   "included": true,
   "baseline": "floor",
@@ -10,6 +12,9 @@
   "package": null,
   "version": null,
   "docsUrl": null,
-  "tooling": { "kind": "none", "note": "NO_TOOLING" },
+  "tooling": {
+    "kind": "none",
+    "note": "NO_TOOLING"
+  },
   "c0Line": "Use raw HTML and CSS only. Do not use a component library."
 }

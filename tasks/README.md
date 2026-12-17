@@ -17,5 +17,12 @@ Do not add or remove without a changelog entry.
 | T11 | Country → region → city dependent fields | local commit 73e441c |
 | T12 | Chart card with table fallback | local commit 73e441c |
 
-Full files live locally at `/home/workdir/artifacts/ds-bench-de/tasks/T0x/{spec.md,checks.json,rubric.md}`.
-Push the rest with `git push origin main` from that clone (SSH/HTTPS credentials required).
+**T02–T12 files are lost.** They lived in a cloud-session workspace (`/home/workdir/...`, commit 73e441c) that was never pushed and no longer exists. Rebuild them from the titles above as new work, and label them as rebuilt.
+
+## Proposed
+
+| Id | Title | Note |
+|----|-------|------|
+| T13 | Money-transfer form with review step | Locale-aware: the field set varies by edition (IBAN/BIC for DE and EU; routing and account number for US; sort code for UK), while the structure, states and checks stay the same. Also used for the portfolio hero demo. |
+
+Locale rule: a task may vary its local field set per edition, but never its structure, required states or number of checks. Cross-edition comparisons use the shared checks only.
